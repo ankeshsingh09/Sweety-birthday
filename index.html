@@ -1,0 +1,188 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#290b35">
+  <title>Happy Birthday Nikki | Ankesh ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="hearts"></div>
+
+  <nav>
+    <div class="logo">❤️ Ankesh & Nikki</div>
+    <button id="musicBtn" onclick="toggleMusic()">🎵 Play Music</button>
+  </nav>
+
+  <audio id="bgMusic" loop>
+    <source src="music/love.mp3" type="audio/mpeg">
+  </audio>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="badge">✨ A Special Day For Someone Special ✨</div>
+
+      <div class="cake" onclick="celebrate()">🎂</div>
+
+      <h1>Happy Birthday</h1>
+      <h2 class="name">Nikki (Sweety) 💗</h2>
+
+      <p class="intro">
+        10 December 2026 is not just a date...
+        It's the birthday of my favourite person!
+      </p>
+
+      <div class="countdown-card">
+        <h3>Countdown to Your Special Day ⏳</h3>
+        <div id="countdown">Loading...</div>
+      </div>
+
+      <button class="main-btn" onclick="openSurprise()">
+        Open Your Surprise 💌
+      </button>
+
+      <div class="scroll">Scroll Down ↓</div>
+    </section>
+
+    <!-- LOVE MESSAGE -->
+    <section class="section">
+      <div class="glass-card">
+        <h2>My Beautiful Princess 👑</h2>
+
+        <p>
+          My dearest Nikki,
+
+          You are my favourite notification,
+          my sweetest thought and my happiest feeling.
+
+          Your smile makes every moment beautiful.
+          I wish your life is always full of love,
+          happiness and endless beautiful memories.
+
+          You are truly special to me. ❤️
+        </p>
+
+        <h3>Forever Special To Me 💗</h3>
+      </div>
+    </section>
+
+    <!-- PHOTO GALLERY -->
+    <section class="gallery section">
+      <h2>Our Beautiful Memories 📸</h2>
+      <p class="sub">Every picture tells a beautiful story.</p>
+
+      <div class="photos">
+        <div class="photo">
+          <<img src="images/nikki1.jpeg" alt="Nikki memory 1">>
+        </div>
+
+        <div class="photo">
+          <img src="images/nikki2.jpeg" alt="Nikki memory 2">
+        </div>
+
+        <div class="photo">
+          <img src="images/nikki3.jpeg" alt="Nikki memory 3">
+        </div>
+
+        <div class="photo">
+          <img src="images/nikki4.jpeg" alt="Nikki memory 4">
+        </div>
+      </div>
+    </section>
+
+    <!-- LOVE LETTER -->
+    <section class="section">
+      <div class="glass-card letter">
+        <div class="envelope">💌</div>
+
+        <h2>A Letter For You</h2>
+
+        <p>
+          Meri pyaari Nikki,
+
+          Tum meri zindagi ka ek bahut hi khoobsurat
+          hissa ho. Tumhari smile mere din ko special
+          bana deti hai.
+
+          Main dua karta hoon ki tumhari har wish
+          poori ho, tumhare har sapne sach hon
+          aur tum hamesha khush raho.
+
+          Kabhi mat bhoolna ki tum mere liye
+          kitni special ho.
+
+          I Love You So Much! ❤️
+        </p>
+
+        <h3>Forever Yours,</h3>
+        <h2>Ankesh Singh ❤️</h2>
+      </div>
+    </section>
+
+    <!-- FINAL SURPRISE -->
+    <section class="final section">
+      <div class="big-heart">❤️</div>
+
+      <h2>Once Again...</h2>
+      <h1>Happy Birthday Nikki!</h1>
+
+      <p>May your smile shine forever. ✨</p>
+
+      <button class="main-btn" onclick="celebrate()">
+        Send You A Million Hearts 💕
+      </button>
+
+      <div class="signature">
+        With Love, Ankesh Singh
+      </div>
+
+      <h2 class="forever">I Love You Forever ❤️♾️</h2>
+    </section>
+
+  </main>
+
+  <!-- POPUP -->
+  <div class="modal" id="surpriseModal">
+    <div class="modal-card">
+
+      <button class="close" onclick="closeSurprise()">✕</button>
+
+      <div class="big-heart">💗</div>
+
+      <h2>Surprise My Sweety!</h2>
+
+      <p>
+        Nikki, you are one of the most precious
+        gifts life has given me.
+
+        Keep smiling, keep shining and never
+        stop being you!
+
+        You deserve all the happiness in this world.
+      </p>
+
+      <h2>I LOVE YOU NIKKI! ❤️</h2>
+
+      <p>Forever yours, Ankesh Singh 💋</p>
+
+      <button class="main-btn" onclick="closeSurprise()">
+        Love You Too 💗
+      </button>
+
+    </div>
+  </div>
+
+  <footer>
+    Made with endless love ❤️
+    <br>
+    Ankesh Singh → Nikki (Sweety)
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
